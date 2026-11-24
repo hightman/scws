@@ -21,7 +21,7 @@ if (!isset($_POST['data']))
 {
 	$charset = 'utf-8';
 	$respond = 'plain';
-	$apiurl = 'http://' . $_SERVER['HTTP_HOST'] . $_SERVER['SCRIPT_NAME'];
+	$apiurl = 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['SCRIPT_NAME'];
 	$version2 = scws_version();
 	include 'header.inc.php';
 	echo <<<__EOF__
@@ -213,7 +213,7 @@ function array_to_xml($var, $tag = '', $type = 'respond')
 	else
 	{
 		$ret .= $indent . '<' . $tag;
-		if ($level == 0) $ret .= ' xmlns:scws="http://www.xunsearch.com/scws"';
+		if ($level == 0) $ret .= ' xmlns:scws="https://www.xunsearch.com/scws"';
 		$ret .= ">\n";
 		foreach ($var as $key => $val)
 		{
