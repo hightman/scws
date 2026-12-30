@@ -3,13 +3,13 @@
 # scws-1.x.x configure - modified by hightman
 
 AC_PREREQ([2.68])
-AC_INIT([scws], [1.2.3], [http://www.xunsearch.com/scws])
+AC_INIT([scws], [1.2.4], [http://www.xunsearch.com/scws])
 
 # init automake
 AM_INIT_AUTOMAKE
 
 # copy right
-AC_COPYRIGHT([Copyright (C)2007-2016, hightman
+AC_COPYRIGHT([Copyright (C)2007-2026, hightman
 This package maybe copied, distributed and modified under
 the terms of my License; see COPYING for more details])
 

@@ -29,6 +29,10 @@
 			<strong>推荐！！</strong>基于 scws + Xapian 的开源全文搜索引擎 
 			<a href="http://www.xunsearch.com" target="_blank">xunsearch（迅搜）</a>发布，是非常好用的 php 全文解决方案！
 		</li>
+        <li class="important">
+		<dt>2026-12-30: SCWS-1.2.4 Released.</dt>
+		<dd>1) 兼容支持 PHP8.x 扩展</dd>
+		</li>
 		<li class="important">
 		<dt>2016-2-24: SCWS-1.2.3 Released.</dt>
 		<dd>1) 兼容支持 PHP7 扩展</dd>
